@@ -1,13 +1,20 @@
-<h1 align="center">
-  <img src="assets/images/logo.png" width="45" height="45" alt="MovieVerse Logo" />
-  MovieVerse
-</h1>
+<p align="center">
+<img src="assets/images/logo.png" width="140" alt="MovieVerse App Logo">
+</p>
 
-### Discover. Explore. Save.
+<h1 align="center">MovieVerse</h1>
 
-MovieVerse is a cross-platform movie and TV show discovery application built with **Flutter**. It
-provides a unified experience for exploring movies and TV shows, discovering people, viewing
-detailed content information, and organizing a personal entertainment library.
+<p align="center"><strong>Discover. Explore. Save.</strong></p>
+
+<p align="center">A modern Flutter application for discovering movies and TV shows, exploring entertainment content, and managing your personal library. </p>
+
+---
+
+## Overview
+
+**MovieVerse** is a cross-platform movie and TV show discovery application built with Flutter and
+Dart. It provides a unified experience for exploring movies and TV shows, discovering people,
+viewing detailed content information, and organizing a personal entertainment library.
 
 The application integrates with **The Movie Database (TMDB) API** for entertainment data and *
 *Firebase Authentication** for user authentication.
